@@ -1,5 +1,26 @@
 # 💫 About Me:
-### Hi there, I'm Vansh Virmani 👋<br><br>I'm a **Full Stack Engineer** building scalable SaaS applications and transitioning into **AI Engineering**, with a strong drive to work in fast-paced **startups** and build products from zero to one[cite: 1]. I'm an AI enthusiast who loves following new AI developments, experimenting with models, and turning practical ideas into working software[cite: 1].<br><br>---<br><br>### 🚀 What I'm All About<br>* **Full Stack + SaaS:** Architecting reliable backend systems, APIs, and responsive web/mobile applications using **React, Next.js, Node.js, Express, Python, Docker, Redis**, and SQL/NoSQL databases[cite: 1].<br>* **AI Engineering:** Applying **Machine Learning, Deep Learning, NLP, and Computer Vision** with **Python, scikit-learn, TensorFlow, Keras, Whisper, Librosa, and OpenCV**—backed by a **Minor in AI from IIT Ropar** and **Foundation in Programming and Data Science from IIT Madras**[cite: 1].<br>* **Startup & Zero-to-One Mindset:** Thriving where ownership is high—from designing fault-tolerant integrations and real-time financial platforms to shipping high-impact features fast[cite: 1].<br><br>---<br><br>### 🛠️ Highlighted Builds & Impact<br>* **Scalable SaaS & Platform Engineering:** Led architecture for a real-time PAMM financial platform with automated trade execution and P&L distribution, built fault-tolerant third-party API wrappers with automated fallbacks, and cut report generation time by **66%** (12s → 4s)[cite: 1].<br>* **ICU Deterioration Prediction:** Built a classification pipeline in Python using clinical vital signs and lab data, focusing on feature engineering, missing-value handling, and precision-recall evaluation[cite: 1].<br>* **AI-Assisted Smart Video Editing System:** Combined **Whisper, Librosa, FFmpeg, and OpenCV** to automate silent-segment removal and subtitle generation, trimming speech-heavy video length by **25–40%**[cite: 1].<br><br>---<br><br>### 📫 Connect With Me<br>* **Email:** virmanivansh2000@gmail.com[cite: 1]
+### Hi there, I'm Vansh Virmani 👋
+
+I'm a **Full Stack Engineer** building scalable SaaS applications and transitioning into **AI Engineering**, with a strong drive to work in fast-paced **startups** and build products from zero to **one**. I'm an AI enthusiast who loves following new AI developments, experimenting with models, and turning practical ideas into working software.
+
+---
+
+### 🚀 What I'm All About
+* **Full Stack + SaaS:** Architecting reliable backend systems, APIs, and responsive web/mobile applications using **React, Next.js, Node.js, Express, Python, Docker, Redis**, and SQL/NoSQL databases.
+* **AI Engineering:** Applying **Machine Learning, Deep Learning, NLP, and Computer Vision** with **Python, scikit-learn, TensorFlow, Keras, Whisper, Librosa, and OpenCV**—backed by a **Minor in AI from IIT Ropar** and **Foundation in Programming and Data Science from IIT Madras**.
+* **Startup & Zero-to-One Mindset:** Thriving where ownership is high—from designing fault-tolerant integrations and real-time financial platforms to shipping high-impact features fast.
+
+---
+
+### 🛠️ Highlighted Builds & Impact
+* **Scalable SaaS & Platform Engineering:** Led architecture for a real-time PAMM financial platform with automated trade execution and P&L distribution, built fault-tolerant third-party API wrappers with automated fallbacks, and cut report generation time by **66%** (12s → 4s).
+* **ICU Deterioration Prediction:** Built a classification pipeline in Python using clinical vital signs and lab data, focusing on feature engineering, missing-value handling, and precision-recall evaluation.
+* **AI-Assisted Smart Video Editing System:** Combined **Whisper, Librosa, FFmpeg, and OpenCV** to automate silent-segment removal and subtitle generation, trimming speech-heavy video length by **25–40%**.
+
+---
+
+### 📫 Connect With Me
+* **Email:** virmanivansh2000@gmail.com
 
 
 ## 🌐 Socials:
